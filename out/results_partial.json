@@ -1,0 +1,3390 @@
+{
+  "title": "复盘桌防护措施组合演练分数（缺测区间样例，n=5，6 项缺测）",
+  "n": 5,
+  "measures": [
+    "门禁核验",
+    "视频联动",
+    "强制隔离",
+    "演练培训",
+    "日志审计"
+  ],
+  "complete": false,
+  "known_count": 26,
+  "missing_count": 6,
+  "denominator": 120,
+  "checks": {
+    "witness_all_attain": true,
+    "permutation_crosscheck": true,
+    "brute_force_matches": true
+  },
+  "players": [
+    {
+      "index": 0,
+      "measure": "门禁核验",
+      "lower_fraction": "253/15",
+      "upper_fraction": "53/3",
+      "lower_decimal": 16.866667,
+      "upper_decimal": 17.666667,
+      "width_fraction": "4/5",
+      "midpoint_fraction": "259/15",
+      "lower_witness": {
+        "bound_fraction": "253/15",
+        "missing_values": [
+          {
+            "mask": 7,
+            "mask_binary": "00111",
+            "members": [
+              "门禁核验",
+              "视频联动",
+              "强制隔离"
+            ],
+            "value": 52,
+            "interval": [
+              52,
+              55
+            ]
+          },
+          {
+            "mask": 8,
+            "mask_binary": "01000",
+            "members": [
+              "演练培训"
+            ],
+            "value": 49,
+            "interval": [
+              46,
+              49
+            ]
+          },
+          {
+            "mask": 15,
+            "mask_binary": "01111",
+            "members": [
+              "门禁核验",
+              "视频联动",
+              "强制隔离",
+              "演练培训"
+            ],
+            "value": 70,
+            "interval": [
+              70,
+              73
+            ]
+          },
+          {
+            "mask": 22,
+            "mask_binary": "10110",
+            "members": [
+              "视频联动",
+              "强制隔离",
+              "日志审计"
+            ],
+            "value": 42,
+            "interval": [
+              39,
+              42
+            ]
+          },
+          {
+            "mask": 27,
+            "mask_binary": "11011",
+            "members": [
+              "门禁核验",
+              "视频联动",
+              "演练培训",
+              "日志审计"
+            ],
+            "value": 91,
+            "interval": [
+              91,
+              94
+            ]
+          },
+          {
+            "mask": 28,
+            "mask_binary": "11100",
+            "members": [
+              "强制隔离",
+              "演练培训",
+              "日志审计"
+            ],
+            "value": 60,
+            "interval": [
+              58,
+              60
+            ]
+          }
+        ],
+        "full_table": [
+          {
+            "mask": 0,
+            "mask_binary": "00000",
+            "coalition": "∅（空组合）",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 1,
+            "mask_binary": "00001",
+            "coalition": "{门禁核验}",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 2,
+            "mask_binary": "00010",
+            "coalition": "{视频联动}",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 3,
+            "mask_binary": "00011",
+            "coalition": "{门禁核验、视频联动}",
+            "value": 64,
+            "missing": false
+          },
+          {
+            "mask": 4,
+            "mask_binary": "00100",
+            "coalition": "{强制隔离}",
+            "value": 28,
+            "missing": false
+          },
+          {
+            "mask": 5,
+            "mask_binary": "00101",
+            "coalition": "{门禁核验、强制隔离}",
+            "value": 30,
+            "missing": false
+          },
+          {
+            "mask": 6,
+            "mask_binary": "00110",
+            "coalition": "{视频联动、强制隔离}",
+            "value": 28,
+            "missing": false
+          },
+          {
+            "mask": 7,
+            "mask_binary": "00111",
+            "coalition": "{门禁核验、视频联动、强制隔离}",
+            "value": 52,
+            "missing": true
+          },
+          {
+            "mask": 8,
+            "mask_binary": "01000",
+            "coalition": "{演练培训}",
+            "value": 49,
+            "missing": true
+          },
+          {
+            "mask": 9,
+            "mask_binary": "01001",
+            "coalition": "{门禁核验、演练培训}",
+            "value": 49,
+            "missing": false
+          },
+          {
+            "mask": 10,
+            "mask_binary": "01010",
+            "coalition": "{视频联动、演练培训}",
+            "value": 47,
+            "missing": false
+          },
+          {
+            "mask": 11,
+            "mask_binary": "01011",
+            "coalition": "{门禁核验、视频联动、演练培训}",
+            "value": 77,
+            "missing": false
+          },
+          {
+            "mask": 12,
+            "mask_binary": "01100",
+            "coalition": "{强制隔离、演练培训}",
+            "value": 39,
+            "missing": false
+          },
+          {
+            "mask": 13,
+            "mask_binary": "01101",
+            "coalition": "{门禁核验、强制隔离、演练培训}",
+            "value": 43,
+            "missing": false
+          },
+          {
+            "mask": 14,
+            "mask_binary": "01110",
+            "coalition": "{视频联动、强制隔离、演练培训}",
+            "value": 39,
+            "missing": false
+          },
+          {
+            "mask": 15,
+            "mask_binary": "01111",
+            "coalition": "{门禁核验、视频联动、强制隔离、演练培训}",
+            "value": 70,
+            "missing": true
+          },
+          {
+            "mask": 16,
+            "mask_binary": "10000",
+            "coalition": "{日志审计}",
+            "value": 45,
+            "missing": false
+          },
+          {
+            "mask": 17,
+            "mask_binary": "10001",
+            "coalition": "{门禁核验、日志审计}",
+            "value": 45,
+            "missing": false
+          },
+          {
+            "mask": 18,
+            "mask_binary": "10010",
+            "coalition": "{视频联动、日志审计}",
+            "value": 47,
+            "missing": false
+          },
+          {
+            "mask": 19,
+            "mask_binary": "10011",
+            "coalition": "{门禁核验、视频联动、日志审计}",
+            "value": 77,
+            "missing": false
+          },
+          {
+            "mask": 20,
+            "mask_binary": "10100",
+            "coalition": "{强制隔离、日志审计}",
+            "value": 38,
+            "missing": false
+          },
+          {
+            "mask": 21,
+            "mask_binary": "10101",
+            "coalition": "{门禁核验、强制隔离、日志审计}",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 22,
+            "mask_binary": "10110",
+            "coalition": "{视频联动、强制隔离、日志审计}",
+            "value": 42,
+            "missing": true
+          },
+          {
+            "mask": 23,
+            "mask_binary": "10111",
+            "coalition": "{门禁核验、视频联动、强制隔离、日志审计}",
+            "value": 72,
+            "missing": false
+          },
+          {
+            "mask": 24,
+            "mask_binary": "11000",
+            "coalition": "{演练培训、日志审计}",
+            "value": 55,
+            "missing": false
+          },
+          {
+            "mask": 25,
+            "mask_binary": "11001",
+            "coalition": "{门禁核验、演练培训、日志审计}",
+            "value": 57,
+            "missing": false
+          },
+          {
+            "mask": 26,
+            "mask_binary": "11010",
+            "coalition": "{视频联动、演练培训、日志审计}",
+            "value": 57,
+            "missing": false
+          },
+          {
+            "mask": 27,
+            "mask_binary": "11011",
+            "coalition": "{门禁核验、视频联动、演练培训、日志审计}",
+            "value": 91,
+            "missing": true
+          },
+          {
+            "mask": 28,
+            "mask_binary": "11100",
+            "coalition": "{强制隔离、演练培训、日志审计}",
+            "value": 60,
+            "missing": true
+          },
+          {
+            "mask": 29,
+            "mask_binary": "11101",
+            "coalition": "{门禁核验、强制隔离、演练培训、日志审计}",
+            "value": 63,
+            "missing": false
+          },
+          {
+            "mask": 30,
+            "mask_binary": "11110",
+            "coalition": "{视频联动、强制隔离、演练培训、日志审计}",
+            "value": 61,
+            "missing": false
+          },
+          {
+            "mask": 31,
+            "mask_binary": "11111",
+            "coalition": "{门禁核验、视频联动、强制隔离、演练培训、日志审计}",
+            "value": 99,
+            "missing": false
+          }
+        ]
+      },
+      "upper_witness": {
+        "bound_fraction": "53/3",
+        "missing_values": [
+          {
+            "mask": 7,
+            "mask_binary": "00111",
+            "members": [
+              "门禁核验",
+              "视频联动",
+              "强制隔离"
+            ],
+            "value": 55,
+            "interval": [
+              52,
+              55
+            ]
+          },
+          {
+            "mask": 8,
+            "mask_binary": "01000",
+            "members": [
+              "演练培训"
+            ],
+            "value": 46,
+            "interval": [
+              46,
+              49
+            ]
+          },
+          {
+            "mask": 15,
+            "mask_binary": "01111",
+            "members": [
+              "门禁核验",
+              "视频联动",
+              "强制隔离",
+              "演练培训"
+            ],
+            "value": 73,
+            "interval": [
+              70,
+              73
+            ]
+          },
+          {
+            "mask": 22,
+            "mask_binary": "10110",
+            "members": [
+              "视频联动",
+              "强制隔离",
+              "日志审计"
+            ],
+            "value": 39,
+            "interval": [
+              39,
+              42
+            ]
+          },
+          {
+            "mask": 27,
+            "mask_binary": "11011",
+            "members": [
+              "门禁核验",
+              "视频联动",
+              "演练培训",
+              "日志审计"
+            ],
+            "value": 94,
+            "interval": [
+              91,
+              94
+            ]
+          },
+          {
+            "mask": 28,
+            "mask_binary": "11100",
+            "members": [
+              "强制隔离",
+              "演练培训",
+              "日志审计"
+            ],
+            "value": 58,
+            "interval": [
+              58,
+              60
+            ]
+          }
+        ],
+        "full_table": [
+          {
+            "mask": 0,
+            "mask_binary": "00000",
+            "coalition": "∅（空组合）",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 1,
+            "mask_binary": "00001",
+            "coalition": "{门禁核验}",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 2,
+            "mask_binary": "00010",
+            "coalition": "{视频联动}",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 3,
+            "mask_binary": "00011",
+            "coalition": "{门禁核验、视频联动}",
+            "value": 64,
+            "missing": false
+          },
+          {
+            "mask": 4,
+            "mask_binary": "00100",
+            "coalition": "{强制隔离}",
+            "value": 28,
+            "missing": false
+          },
+          {
+            "mask": 5,
+            "mask_binary": "00101",
+            "coalition": "{门禁核验、强制隔离}",
+            "value": 30,
+            "missing": false
+          },
+          {
+            "mask": 6,
+            "mask_binary": "00110",
+            "coalition": "{视频联动、强制隔离}",
+            "value": 28,
+            "missing": false
+          },
+          {
+            "mask": 7,
+            "mask_binary": "00111",
+            "coalition": "{门禁核验、视频联动、强制隔离}",
+            "value": 55,
+            "missing": true
+          },
+          {
+            "mask": 8,
+            "mask_binary": "01000",
+            "coalition": "{演练培训}",
+            "value": 46,
+            "missing": true
+          },
+          {
+            "mask": 9,
+            "mask_binary": "01001",
+            "coalition": "{门禁核验、演练培训}",
+            "value": 49,
+            "missing": false
+          },
+          {
+            "mask": 10,
+            "mask_binary": "01010",
+            "coalition": "{视频联动、演练培训}",
+            "value": 47,
+            "missing": false
+          },
+          {
+            "mask": 11,
+            "mask_binary": "01011",
+            "coalition": "{门禁核验、视频联动、演练培训}",
+            "value": 77,
+            "missing": false
+          },
+          {
+            "mask": 12,
+            "mask_binary": "01100",
+            "coalition": "{强制隔离、演练培训}",
+            "value": 39,
+            "missing": false
+          },
+          {
+            "mask": 13,
+            "mask_binary": "01101",
+            "coalition": "{门禁核验、强制隔离、演练培训}",
+            "value": 43,
+            "missing": false
+          },
+          {
+            "mask": 14,
+            "mask_binary": "01110",
+            "coalition": "{视频联动、强制隔离、演练培训}",
+            "value": 39,
+            "missing": false
+          },
+          {
+            "mask": 15,
+            "mask_binary": "01111",
+            "coalition": "{门禁核验、视频联动、强制隔离、演练培训}",
+            "value": 73,
+            "missing": true
+          },
+          {
+            "mask": 16,
+            "mask_binary": "10000",
+            "coalition": "{日志审计}",
+            "value": 45,
+            "missing": false
+          },
+          {
+            "mask": 17,
+            "mask_binary": "10001",
+            "coalition": "{门禁核验、日志审计}",
+            "value": 45,
+            "missing": false
+          },
+          {
+            "mask": 18,
+            "mask_binary": "10010",
+            "coalition": "{视频联动、日志审计}",
+            "value": 47,
+            "missing": false
+          },
+          {
+            "mask": 19,
+            "mask_binary": "10011",
+            "coalition": "{门禁核验、视频联动、日志审计}",
+            "value": 77,
+            "missing": false
+          },
+          {
+            "mask": 20,
+            "mask_binary": "10100",
+            "coalition": "{强制隔离、日志审计}",
+            "value": 38,
+            "missing": false
+          },
+          {
+            "mask": 21,
+            "mask_binary": "10101",
+            "coalition": "{门禁核验、强制隔离、日志审计}",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 22,
+            "mask_binary": "10110",
+            "coalition": "{视频联动、强制隔离、日志审计}",
+            "value": 39,
+            "missing": true
+          },
+          {
+            "mask": 23,
+            "mask_binary": "10111",
+            "coalition": "{门禁核验、视频联动、强制隔离、日志审计}",
+            "value": 72,
+            "missing": false
+          },
+          {
+            "mask": 24,
+            "mask_binary": "11000",
+            "coalition": "{演练培训、日志审计}",
+            "value": 55,
+            "missing": false
+          },
+          {
+            "mask": 25,
+            "mask_binary": "11001",
+            "coalition": "{门禁核验、演练培训、日志审计}",
+            "value": 57,
+            "missing": false
+          },
+          {
+            "mask": 26,
+            "mask_binary": "11010",
+            "coalition": "{视频联动、演练培训、日志审计}",
+            "value": 57,
+            "missing": false
+          },
+          {
+            "mask": 27,
+            "mask_binary": "11011",
+            "coalition": "{门禁核验、视频联动、演练培训、日志审计}",
+            "value": 94,
+            "missing": true
+          },
+          {
+            "mask": 28,
+            "mask_binary": "11100",
+            "coalition": "{强制隔离、演练培训、日志审计}",
+            "value": 58,
+            "missing": true
+          },
+          {
+            "mask": 29,
+            "mask_binary": "11101",
+            "coalition": "{门禁核验、强制隔离、演练培训、日志审计}",
+            "value": 63,
+            "missing": false
+          },
+          {
+            "mask": 30,
+            "mask_binary": "11110",
+            "coalition": "{视频联动、强制隔离、演练培训、日志审计}",
+            "value": 61,
+            "missing": false
+          },
+          {
+            "mask": 31,
+            "mask_binary": "11111",
+            "coalition": "{门禁核验、视频联动、强制隔离、演练培训、日志审计}",
+            "value": 99,
+            "missing": false
+          }
+        ]
+      },
+      "witness_attainment_ok": true
+    },
+    {
+      "index": 1,
+      "measure": "视频联动",
+      "lower_fraction": "239/15",
+      "upper_fraction": "1001/60",
+      "lower_decimal": 15.933333,
+      "upper_decimal": 16.683333,
+      "width_fraction": "3/4",
+      "midpoint_fraction": "1957/120",
+      "lower_witness": {
+        "bound_fraction": "239/15",
+        "missing_values": [
+          {
+            "mask": 7,
+            "mask_binary": "00111",
+            "members": [
+              "门禁核验",
+              "视频联动",
+              "强制隔离"
+            ],
+            "value": 52,
+            "interval": [
+              52,
+              55
+            ]
+          },
+          {
+            "mask": 8,
+            "mask_binary": "01000",
+            "members": [
+              "演练培训"
+            ],
+            "value": 49,
+            "interval": [
+              46,
+              49
+            ]
+          },
+          {
+            "mask": 15,
+            "mask_binary": "01111",
+            "members": [
+              "门禁核验",
+              "视频联动",
+              "强制隔离",
+              "演练培训"
+            ],
+            "value": 70,
+            "interval": [
+              70,
+              73
+            ]
+          },
+          {
+            "mask": 22,
+            "mask_binary": "10110",
+            "members": [
+              "视频联动",
+              "强制隔离",
+              "日志审计"
+            ],
+            "value": 39,
+            "interval": [
+              39,
+              42
+            ]
+          },
+          {
+            "mask": 27,
+            "mask_binary": "11011",
+            "members": [
+              "门禁核验",
+              "视频联动",
+              "演练培训",
+              "日志审计"
+            ],
+            "value": 91,
+            "interval": [
+              91,
+              94
+            ]
+          },
+          {
+            "mask": 28,
+            "mask_binary": "11100",
+            "members": [
+              "强制隔离",
+              "演练培训",
+              "日志审计"
+            ],
+            "value": 60,
+            "interval": [
+              58,
+              60
+            ]
+          }
+        ],
+        "full_table": [
+          {
+            "mask": 0,
+            "mask_binary": "00000",
+            "coalition": "∅（空组合）",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 1,
+            "mask_binary": "00001",
+            "coalition": "{门禁核验}",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 2,
+            "mask_binary": "00010",
+            "coalition": "{视频联动}",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 3,
+            "mask_binary": "00011",
+            "coalition": "{门禁核验、视频联动}",
+            "value": 64,
+            "missing": false
+          },
+          {
+            "mask": 4,
+            "mask_binary": "00100",
+            "coalition": "{强制隔离}",
+            "value": 28,
+            "missing": false
+          },
+          {
+            "mask": 5,
+            "mask_binary": "00101",
+            "coalition": "{门禁核验、强制隔离}",
+            "value": 30,
+            "missing": false
+          },
+          {
+            "mask": 6,
+            "mask_binary": "00110",
+            "coalition": "{视频联动、强制隔离}",
+            "value": 28,
+            "missing": false
+          },
+          {
+            "mask": 7,
+            "mask_binary": "00111",
+            "coalition": "{门禁核验、视频联动、强制隔离}",
+            "value": 52,
+            "missing": true
+          },
+          {
+            "mask": 8,
+            "mask_binary": "01000",
+            "coalition": "{演练培训}",
+            "value": 49,
+            "missing": true
+          },
+          {
+            "mask": 9,
+            "mask_binary": "01001",
+            "coalition": "{门禁核验、演练培训}",
+            "value": 49,
+            "missing": false
+          },
+          {
+            "mask": 10,
+            "mask_binary": "01010",
+            "coalition": "{视频联动、演练培训}",
+            "value": 47,
+            "missing": false
+          },
+          {
+            "mask": 11,
+            "mask_binary": "01011",
+            "coalition": "{门禁核验、视频联动、演练培训}",
+            "value": 77,
+            "missing": false
+          },
+          {
+            "mask": 12,
+            "mask_binary": "01100",
+            "coalition": "{强制隔离、演练培训}",
+            "value": 39,
+            "missing": false
+          },
+          {
+            "mask": 13,
+            "mask_binary": "01101",
+            "coalition": "{门禁核验、强制隔离、演练培训}",
+            "value": 43,
+            "missing": false
+          },
+          {
+            "mask": 14,
+            "mask_binary": "01110",
+            "coalition": "{视频联动、强制隔离、演练培训}",
+            "value": 39,
+            "missing": false
+          },
+          {
+            "mask": 15,
+            "mask_binary": "01111",
+            "coalition": "{门禁核验、视频联动、强制隔离、演练培训}",
+            "value": 70,
+            "missing": true
+          },
+          {
+            "mask": 16,
+            "mask_binary": "10000",
+            "coalition": "{日志审计}",
+            "value": 45,
+            "missing": false
+          },
+          {
+            "mask": 17,
+            "mask_binary": "10001",
+            "coalition": "{门禁核验、日志审计}",
+            "value": 45,
+            "missing": false
+          },
+          {
+            "mask": 18,
+            "mask_binary": "10010",
+            "coalition": "{视频联动、日志审计}",
+            "value": 47,
+            "missing": false
+          },
+          {
+            "mask": 19,
+            "mask_binary": "10011",
+            "coalition": "{门禁核验、视频联动、日志审计}",
+            "value": 77,
+            "missing": false
+          },
+          {
+            "mask": 20,
+            "mask_binary": "10100",
+            "coalition": "{强制隔离、日志审计}",
+            "value": 38,
+            "missing": false
+          },
+          {
+            "mask": 21,
+            "mask_binary": "10101",
+            "coalition": "{门禁核验、强制隔离、日志审计}",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 22,
+            "mask_binary": "10110",
+            "coalition": "{视频联动、强制隔离、日志审计}",
+            "value": 39,
+            "missing": true
+          },
+          {
+            "mask": 23,
+            "mask_binary": "10111",
+            "coalition": "{门禁核验、视频联动、强制隔离、日志审计}",
+            "value": 72,
+            "missing": false
+          },
+          {
+            "mask": 24,
+            "mask_binary": "11000",
+            "coalition": "{演练培训、日志审计}",
+            "value": 55,
+            "missing": false
+          },
+          {
+            "mask": 25,
+            "mask_binary": "11001",
+            "coalition": "{门禁核验、演练培训、日志审计}",
+            "value": 57,
+            "missing": false
+          },
+          {
+            "mask": 26,
+            "mask_binary": "11010",
+            "coalition": "{视频联动、演练培训、日志审计}",
+            "value": 57,
+            "missing": false
+          },
+          {
+            "mask": 27,
+            "mask_binary": "11011",
+            "coalition": "{门禁核验、视频联动、演练培训、日志审计}",
+            "value": 91,
+            "missing": true
+          },
+          {
+            "mask": 28,
+            "mask_binary": "11100",
+            "coalition": "{强制隔离、演练培训、日志审计}",
+            "value": 60,
+            "missing": true
+          },
+          {
+            "mask": 29,
+            "mask_binary": "11101",
+            "coalition": "{门禁核验、强制隔离、演练培训、日志审计}",
+            "value": 63,
+            "missing": false
+          },
+          {
+            "mask": 30,
+            "mask_binary": "11110",
+            "coalition": "{视频联动、强制隔离、演练培训、日志审计}",
+            "value": 61,
+            "missing": false
+          },
+          {
+            "mask": 31,
+            "mask_binary": "11111",
+            "coalition": "{门禁核验、视频联动、强制隔离、演练培训、日志审计}",
+            "value": 99,
+            "missing": false
+          }
+        ]
+      },
+      "upper_witness": {
+        "bound_fraction": "1001/60",
+        "missing_values": [
+          {
+            "mask": 7,
+            "mask_binary": "00111",
+            "members": [
+              "门禁核验",
+              "视频联动",
+              "强制隔离"
+            ],
+            "value": 55,
+            "interval": [
+              52,
+              55
+            ]
+          },
+          {
+            "mask": 8,
+            "mask_binary": "01000",
+            "members": [
+              "演练培训"
+            ],
+            "value": 46,
+            "interval": [
+              46,
+              49
+            ]
+          },
+          {
+            "mask": 15,
+            "mask_binary": "01111",
+            "members": [
+              "门禁核验",
+              "视频联动",
+              "强制隔离",
+              "演练培训"
+            ],
+            "value": 73,
+            "interval": [
+              70,
+              73
+            ]
+          },
+          {
+            "mask": 22,
+            "mask_binary": "10110",
+            "members": [
+              "视频联动",
+              "强制隔离",
+              "日志审计"
+            ],
+            "value": 42,
+            "interval": [
+              39,
+              42
+            ]
+          },
+          {
+            "mask": 27,
+            "mask_binary": "11011",
+            "members": [
+              "门禁核验",
+              "视频联动",
+              "演练培训",
+              "日志审计"
+            ],
+            "value": 94,
+            "interval": [
+              91,
+              94
+            ]
+          },
+          {
+            "mask": 28,
+            "mask_binary": "11100",
+            "members": [
+              "强制隔离",
+              "演练培训",
+              "日志审计"
+            ],
+            "value": 58,
+            "interval": [
+              58,
+              60
+            ]
+          }
+        ],
+        "full_table": [
+          {
+            "mask": 0,
+            "mask_binary": "00000",
+            "coalition": "∅（空组合）",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 1,
+            "mask_binary": "00001",
+            "coalition": "{门禁核验}",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 2,
+            "mask_binary": "00010",
+            "coalition": "{视频联动}",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 3,
+            "mask_binary": "00011",
+            "coalition": "{门禁核验、视频联动}",
+            "value": 64,
+            "missing": false
+          },
+          {
+            "mask": 4,
+            "mask_binary": "00100",
+            "coalition": "{强制隔离}",
+            "value": 28,
+            "missing": false
+          },
+          {
+            "mask": 5,
+            "mask_binary": "00101",
+            "coalition": "{门禁核验、强制隔离}",
+            "value": 30,
+            "missing": false
+          },
+          {
+            "mask": 6,
+            "mask_binary": "00110",
+            "coalition": "{视频联动、强制隔离}",
+            "value": 28,
+            "missing": false
+          },
+          {
+            "mask": 7,
+            "mask_binary": "00111",
+            "coalition": "{门禁核验、视频联动、强制隔离}",
+            "value": 55,
+            "missing": true
+          },
+          {
+            "mask": 8,
+            "mask_binary": "01000",
+            "coalition": "{演练培训}",
+            "value": 46,
+            "missing": true
+          },
+          {
+            "mask": 9,
+            "mask_binary": "01001",
+            "coalition": "{门禁核验、演练培训}",
+            "value": 49,
+            "missing": false
+          },
+          {
+            "mask": 10,
+            "mask_binary": "01010",
+            "coalition": "{视频联动、演练培训}",
+            "value": 47,
+            "missing": false
+          },
+          {
+            "mask": 11,
+            "mask_binary": "01011",
+            "coalition": "{门禁核验、视频联动、演练培训}",
+            "value": 77,
+            "missing": false
+          },
+          {
+            "mask": 12,
+            "mask_binary": "01100",
+            "coalition": "{强制隔离、演练培训}",
+            "value": 39,
+            "missing": false
+          },
+          {
+            "mask": 13,
+            "mask_binary": "01101",
+            "coalition": "{门禁核验、强制隔离、演练培训}",
+            "value": 43,
+            "missing": false
+          },
+          {
+            "mask": 14,
+            "mask_binary": "01110",
+            "coalition": "{视频联动、强制隔离、演练培训}",
+            "value": 39,
+            "missing": false
+          },
+          {
+            "mask": 15,
+            "mask_binary": "01111",
+            "coalition": "{门禁核验、视频联动、强制隔离、演练培训}",
+            "value": 73,
+            "missing": true
+          },
+          {
+            "mask": 16,
+            "mask_binary": "10000",
+            "coalition": "{日志审计}",
+            "value": 45,
+            "missing": false
+          },
+          {
+            "mask": 17,
+            "mask_binary": "10001",
+            "coalition": "{门禁核验、日志审计}",
+            "value": 45,
+            "missing": false
+          },
+          {
+            "mask": 18,
+            "mask_binary": "10010",
+            "coalition": "{视频联动、日志审计}",
+            "value": 47,
+            "missing": false
+          },
+          {
+            "mask": 19,
+            "mask_binary": "10011",
+            "coalition": "{门禁核验、视频联动、日志审计}",
+            "value": 77,
+            "missing": false
+          },
+          {
+            "mask": 20,
+            "mask_binary": "10100",
+            "coalition": "{强制隔离、日志审计}",
+            "value": 38,
+            "missing": false
+          },
+          {
+            "mask": 21,
+            "mask_binary": "10101",
+            "coalition": "{门禁核验、强制隔离、日志审计}",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 22,
+            "mask_binary": "10110",
+            "coalition": "{视频联动、强制隔离、日志审计}",
+            "value": 42,
+            "missing": true
+          },
+          {
+            "mask": 23,
+            "mask_binary": "10111",
+            "coalition": "{门禁核验、视频联动、强制隔离、日志审计}",
+            "value": 72,
+            "missing": false
+          },
+          {
+            "mask": 24,
+            "mask_binary": "11000",
+            "coalition": "{演练培训、日志审计}",
+            "value": 55,
+            "missing": false
+          },
+          {
+            "mask": 25,
+            "mask_binary": "11001",
+            "coalition": "{门禁核验、演练培训、日志审计}",
+            "value": 57,
+            "missing": false
+          },
+          {
+            "mask": 26,
+            "mask_binary": "11010",
+            "coalition": "{视频联动、演练培训、日志审计}",
+            "value": 57,
+            "missing": false
+          },
+          {
+            "mask": 27,
+            "mask_binary": "11011",
+            "coalition": "{门禁核验、视频联动、演练培训、日志审计}",
+            "value": 94,
+            "missing": true
+          },
+          {
+            "mask": 28,
+            "mask_binary": "11100",
+            "coalition": "{强制隔离、演练培训、日志审计}",
+            "value": 58,
+            "missing": true
+          },
+          {
+            "mask": 29,
+            "mask_binary": "11101",
+            "coalition": "{门禁核验、强制隔离、演练培训、日志审计}",
+            "value": 63,
+            "missing": false
+          },
+          {
+            "mask": 30,
+            "mask_binary": "11110",
+            "coalition": "{视频联动、强制隔离、演练培训、日志审计}",
+            "value": 61,
+            "missing": false
+          },
+          {
+            "mask": 31,
+            "mask_binary": "11111",
+            "coalition": "{门禁核验、视频联动、强制隔离、演练培训、日志审计}",
+            "value": 99,
+            "missing": false
+          }
+        ]
+      },
+      "witness_attainment_ok": true
+    },
+    {
+      "index": 2,
+      "measure": "强制隔离",
+      "lower_fraction": "-93/20",
+      "upper_fraction": "-209/60",
+      "lower_decimal": -4.65,
+      "upper_decimal": -3.483333,
+      "width_fraction": "7/6",
+      "midpoint_fraction": "-61/15",
+      "lower_witness": {
+        "bound_fraction": "-93/20",
+        "missing_values": [
+          {
+            "mask": 7,
+            "mask_binary": "00111",
+            "members": [
+              "门禁核验",
+              "视频联动",
+              "强制隔离"
+            ],
+            "value": 52,
+            "interval": [
+              52,
+              55
+            ]
+          },
+          {
+            "mask": 8,
+            "mask_binary": "01000",
+            "members": [
+              "演练培训"
+            ],
+            "value": 49,
+            "interval": [
+              46,
+              49
+            ]
+          },
+          {
+            "mask": 15,
+            "mask_binary": "01111",
+            "members": [
+              "门禁核验",
+              "视频联动",
+              "强制隔离",
+              "演练培训"
+            ],
+            "value": 70,
+            "interval": [
+              70,
+              73
+            ]
+          },
+          {
+            "mask": 22,
+            "mask_binary": "10110",
+            "members": [
+              "视频联动",
+              "强制隔离",
+              "日志审计"
+            ],
+            "value": 39,
+            "interval": [
+              39,
+              42
+            ]
+          },
+          {
+            "mask": 27,
+            "mask_binary": "11011",
+            "members": [
+              "门禁核验",
+              "视频联动",
+              "演练培训",
+              "日志审计"
+            ],
+            "value": 94,
+            "interval": [
+              91,
+              94
+            ]
+          },
+          {
+            "mask": 28,
+            "mask_binary": "11100",
+            "members": [
+              "强制隔离",
+              "演练培训",
+              "日志审计"
+            ],
+            "value": 58,
+            "interval": [
+              58,
+              60
+            ]
+          }
+        ],
+        "full_table": [
+          {
+            "mask": 0,
+            "mask_binary": "00000",
+            "coalition": "∅（空组合）",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 1,
+            "mask_binary": "00001",
+            "coalition": "{门禁核验}",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 2,
+            "mask_binary": "00010",
+            "coalition": "{视频联动}",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 3,
+            "mask_binary": "00011",
+            "coalition": "{门禁核验、视频联动}",
+            "value": 64,
+            "missing": false
+          },
+          {
+            "mask": 4,
+            "mask_binary": "00100",
+            "coalition": "{强制隔离}",
+            "value": 28,
+            "missing": false
+          },
+          {
+            "mask": 5,
+            "mask_binary": "00101",
+            "coalition": "{门禁核验、强制隔离}",
+            "value": 30,
+            "missing": false
+          },
+          {
+            "mask": 6,
+            "mask_binary": "00110",
+            "coalition": "{视频联动、强制隔离}",
+            "value": 28,
+            "missing": false
+          },
+          {
+            "mask": 7,
+            "mask_binary": "00111",
+            "coalition": "{门禁核验、视频联动、强制隔离}",
+            "value": 52,
+            "missing": true
+          },
+          {
+            "mask": 8,
+            "mask_binary": "01000",
+            "coalition": "{演练培训}",
+            "value": 49,
+            "missing": true
+          },
+          {
+            "mask": 9,
+            "mask_binary": "01001",
+            "coalition": "{门禁核验、演练培训}",
+            "value": 49,
+            "missing": false
+          },
+          {
+            "mask": 10,
+            "mask_binary": "01010",
+            "coalition": "{视频联动、演练培训}",
+            "value": 47,
+            "missing": false
+          },
+          {
+            "mask": 11,
+            "mask_binary": "01011",
+            "coalition": "{门禁核验、视频联动、演练培训}",
+            "value": 77,
+            "missing": false
+          },
+          {
+            "mask": 12,
+            "mask_binary": "01100",
+            "coalition": "{强制隔离、演练培训}",
+            "value": 39,
+            "missing": false
+          },
+          {
+            "mask": 13,
+            "mask_binary": "01101",
+            "coalition": "{门禁核验、强制隔离、演练培训}",
+            "value": 43,
+            "missing": false
+          },
+          {
+            "mask": 14,
+            "mask_binary": "01110",
+            "coalition": "{视频联动、强制隔离、演练培训}",
+            "value": 39,
+            "missing": false
+          },
+          {
+            "mask": 15,
+            "mask_binary": "01111",
+            "coalition": "{门禁核验、视频联动、强制隔离、演练培训}",
+            "value": 70,
+            "missing": true
+          },
+          {
+            "mask": 16,
+            "mask_binary": "10000",
+            "coalition": "{日志审计}",
+            "value": 45,
+            "missing": false
+          },
+          {
+            "mask": 17,
+            "mask_binary": "10001",
+            "coalition": "{门禁核验、日志审计}",
+            "value": 45,
+            "missing": false
+          },
+          {
+            "mask": 18,
+            "mask_binary": "10010",
+            "coalition": "{视频联动、日志审计}",
+            "value": 47,
+            "missing": false
+          },
+          {
+            "mask": 19,
+            "mask_binary": "10011",
+            "coalition": "{门禁核验、视频联动、日志审计}",
+            "value": 77,
+            "missing": false
+          },
+          {
+            "mask": 20,
+            "mask_binary": "10100",
+            "coalition": "{强制隔离、日志审计}",
+            "value": 38,
+            "missing": false
+          },
+          {
+            "mask": 21,
+            "mask_binary": "10101",
+            "coalition": "{门禁核验、强制隔离、日志审计}",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 22,
+            "mask_binary": "10110",
+            "coalition": "{视频联动、强制隔离、日志审计}",
+            "value": 39,
+            "missing": true
+          },
+          {
+            "mask": 23,
+            "mask_binary": "10111",
+            "coalition": "{门禁核验、视频联动、强制隔离、日志审计}",
+            "value": 72,
+            "missing": false
+          },
+          {
+            "mask": 24,
+            "mask_binary": "11000",
+            "coalition": "{演练培训、日志审计}",
+            "value": 55,
+            "missing": false
+          },
+          {
+            "mask": 25,
+            "mask_binary": "11001",
+            "coalition": "{门禁核验、演练培训、日志审计}",
+            "value": 57,
+            "missing": false
+          },
+          {
+            "mask": 26,
+            "mask_binary": "11010",
+            "coalition": "{视频联动、演练培训、日志审计}",
+            "value": 57,
+            "missing": false
+          },
+          {
+            "mask": 27,
+            "mask_binary": "11011",
+            "coalition": "{门禁核验、视频联动、演练培训、日志审计}",
+            "value": 94,
+            "missing": true
+          },
+          {
+            "mask": 28,
+            "mask_binary": "11100",
+            "coalition": "{强制隔离、演练培训、日志审计}",
+            "value": 58,
+            "missing": true
+          },
+          {
+            "mask": 29,
+            "mask_binary": "11101",
+            "coalition": "{门禁核验、强制隔离、演练培训、日志审计}",
+            "value": 63,
+            "missing": false
+          },
+          {
+            "mask": 30,
+            "mask_binary": "11110",
+            "coalition": "{视频联动、强制隔离、演练培训、日志审计}",
+            "value": 61,
+            "missing": false
+          },
+          {
+            "mask": 31,
+            "mask_binary": "11111",
+            "coalition": "{门禁核验、视频联动、强制隔离、演练培训、日志审计}",
+            "value": 99,
+            "missing": false
+          }
+        ]
+      },
+      "upper_witness": {
+        "bound_fraction": "-209/60",
+        "missing_values": [
+          {
+            "mask": 7,
+            "mask_binary": "00111",
+            "members": [
+              "门禁核验",
+              "视频联动",
+              "强制隔离"
+            ],
+            "value": 55,
+            "interval": [
+              52,
+              55
+            ]
+          },
+          {
+            "mask": 8,
+            "mask_binary": "01000",
+            "members": [
+              "演练培训"
+            ],
+            "value": 46,
+            "interval": [
+              46,
+              49
+            ]
+          },
+          {
+            "mask": 15,
+            "mask_binary": "01111",
+            "members": [
+              "门禁核验",
+              "视频联动",
+              "强制隔离",
+              "演练培训"
+            ],
+            "value": 73,
+            "interval": [
+              70,
+              73
+            ]
+          },
+          {
+            "mask": 22,
+            "mask_binary": "10110",
+            "members": [
+              "视频联动",
+              "强制隔离",
+              "日志审计"
+            ],
+            "value": 42,
+            "interval": [
+              39,
+              42
+            ]
+          },
+          {
+            "mask": 27,
+            "mask_binary": "11011",
+            "members": [
+              "门禁核验",
+              "视频联动",
+              "演练培训",
+              "日志审计"
+            ],
+            "value": 91,
+            "interval": [
+              91,
+              94
+            ]
+          },
+          {
+            "mask": 28,
+            "mask_binary": "11100",
+            "members": [
+              "强制隔离",
+              "演练培训",
+              "日志审计"
+            ],
+            "value": 60,
+            "interval": [
+              58,
+              60
+            ]
+          }
+        ],
+        "full_table": [
+          {
+            "mask": 0,
+            "mask_binary": "00000",
+            "coalition": "∅（空组合）",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 1,
+            "mask_binary": "00001",
+            "coalition": "{门禁核验}",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 2,
+            "mask_binary": "00010",
+            "coalition": "{视频联动}",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 3,
+            "mask_binary": "00011",
+            "coalition": "{门禁核验、视频联动}",
+            "value": 64,
+            "missing": false
+          },
+          {
+            "mask": 4,
+            "mask_binary": "00100",
+            "coalition": "{强制隔离}",
+            "value": 28,
+            "missing": false
+          },
+          {
+            "mask": 5,
+            "mask_binary": "00101",
+            "coalition": "{门禁核验、强制隔离}",
+            "value": 30,
+            "missing": false
+          },
+          {
+            "mask": 6,
+            "mask_binary": "00110",
+            "coalition": "{视频联动、强制隔离}",
+            "value": 28,
+            "missing": false
+          },
+          {
+            "mask": 7,
+            "mask_binary": "00111",
+            "coalition": "{门禁核验、视频联动、强制隔离}",
+            "value": 55,
+            "missing": true
+          },
+          {
+            "mask": 8,
+            "mask_binary": "01000",
+            "coalition": "{演练培训}",
+            "value": 46,
+            "missing": true
+          },
+          {
+            "mask": 9,
+            "mask_binary": "01001",
+            "coalition": "{门禁核验、演练培训}",
+            "value": 49,
+            "missing": false
+          },
+          {
+            "mask": 10,
+            "mask_binary": "01010",
+            "coalition": "{视频联动、演练培训}",
+            "value": 47,
+            "missing": false
+          },
+          {
+            "mask": 11,
+            "mask_binary": "01011",
+            "coalition": "{门禁核验、视频联动、演练培训}",
+            "value": 77,
+            "missing": false
+          },
+          {
+            "mask": 12,
+            "mask_binary": "01100",
+            "coalition": "{强制隔离、演练培训}",
+            "value": 39,
+            "missing": false
+          },
+          {
+            "mask": 13,
+            "mask_binary": "01101",
+            "coalition": "{门禁核验、强制隔离、演练培训}",
+            "value": 43,
+            "missing": false
+          },
+          {
+            "mask": 14,
+            "mask_binary": "01110",
+            "coalition": "{视频联动、强制隔离、演练培训}",
+            "value": 39,
+            "missing": false
+          },
+          {
+            "mask": 15,
+            "mask_binary": "01111",
+            "coalition": "{门禁核验、视频联动、强制隔离、演练培训}",
+            "value": 73,
+            "missing": true
+          },
+          {
+            "mask": 16,
+            "mask_binary": "10000",
+            "coalition": "{日志审计}",
+            "value": 45,
+            "missing": false
+          },
+          {
+            "mask": 17,
+            "mask_binary": "10001",
+            "coalition": "{门禁核验、日志审计}",
+            "value": 45,
+            "missing": false
+          },
+          {
+            "mask": 18,
+            "mask_binary": "10010",
+            "coalition": "{视频联动、日志审计}",
+            "value": 47,
+            "missing": false
+          },
+          {
+            "mask": 19,
+            "mask_binary": "10011",
+            "coalition": "{门禁核验、视频联动、日志审计}",
+            "value": 77,
+            "missing": false
+          },
+          {
+            "mask": 20,
+            "mask_binary": "10100",
+            "coalition": "{强制隔离、日志审计}",
+            "value": 38,
+            "missing": false
+          },
+          {
+            "mask": 21,
+            "mask_binary": "10101",
+            "coalition": "{门禁核验、强制隔离、日志审计}",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 22,
+            "mask_binary": "10110",
+            "coalition": "{视频联动、强制隔离、日志审计}",
+            "value": 42,
+            "missing": true
+          },
+          {
+            "mask": 23,
+            "mask_binary": "10111",
+            "coalition": "{门禁核验、视频联动、强制隔离、日志审计}",
+            "value": 72,
+            "missing": false
+          },
+          {
+            "mask": 24,
+            "mask_binary": "11000",
+            "coalition": "{演练培训、日志审计}",
+            "value": 55,
+            "missing": false
+          },
+          {
+            "mask": 25,
+            "mask_binary": "11001",
+            "coalition": "{门禁核验、演练培训、日志审计}",
+            "value": 57,
+            "missing": false
+          },
+          {
+            "mask": 26,
+            "mask_binary": "11010",
+            "coalition": "{视频联动、演练培训、日志审计}",
+            "value": 57,
+            "missing": false
+          },
+          {
+            "mask": 27,
+            "mask_binary": "11011",
+            "coalition": "{门禁核验、视频联动、演练培训、日志审计}",
+            "value": 91,
+            "missing": true
+          },
+          {
+            "mask": 28,
+            "mask_binary": "11100",
+            "coalition": "{强制隔离、演练培训、日志审计}",
+            "value": 60,
+            "missing": true
+          },
+          {
+            "mask": 29,
+            "mask_binary": "11101",
+            "coalition": "{门禁核验、强制隔离、演练培训、日志审计}",
+            "value": 63,
+            "missing": false
+          },
+          {
+            "mask": 30,
+            "mask_binary": "11110",
+            "coalition": "{视频联动、强制隔离、演练培训、日志审计}",
+            "value": 61,
+            "missing": false
+          },
+          {
+            "mask": 31,
+            "mask_binary": "11111",
+            "coalition": "{门禁核验、视频联动、强制隔离、演练培训、日志审计}",
+            "value": 99,
+            "missing": false
+          }
+        ]
+      },
+      "witness_attainment_ok": true
+    },
+    {
+      "index": 3,
+      "measure": "演练培训",
+      "lower_fraction": "439/30",
+      "upper_fraction": "159/10",
+      "lower_decimal": 14.633333,
+      "upper_decimal": 15.9,
+      "width_fraction": "19/15",
+      "midpoint_fraction": "229/15",
+      "lower_witness": {
+        "bound_fraction": "439/30",
+        "missing_values": [
+          {
+            "mask": 7,
+            "mask_binary": "00111",
+            "members": [
+              "门禁核验",
+              "视频联动",
+              "强制隔离"
+            ],
+            "value": 55,
+            "interval": [
+              52,
+              55
+            ]
+          },
+          {
+            "mask": 8,
+            "mask_binary": "01000",
+            "members": [
+              "演练培训"
+            ],
+            "value": 46,
+            "interval": [
+              46,
+              49
+            ]
+          },
+          {
+            "mask": 15,
+            "mask_binary": "01111",
+            "members": [
+              "门禁核验",
+              "视频联动",
+              "强制隔离",
+              "演练培训"
+            ],
+            "value": 70,
+            "interval": [
+              70,
+              73
+            ]
+          },
+          {
+            "mask": 22,
+            "mask_binary": "10110",
+            "members": [
+              "视频联动",
+              "强制隔离",
+              "日志审计"
+            ],
+            "value": 42,
+            "interval": [
+              39,
+              42
+            ]
+          },
+          {
+            "mask": 27,
+            "mask_binary": "11011",
+            "members": [
+              "门禁核验",
+              "视频联动",
+              "演练培训",
+              "日志审计"
+            ],
+            "value": 91,
+            "interval": [
+              91,
+              94
+            ]
+          },
+          {
+            "mask": 28,
+            "mask_binary": "11100",
+            "members": [
+              "强制隔离",
+              "演练培训",
+              "日志审计"
+            ],
+            "value": 58,
+            "interval": [
+              58,
+              60
+            ]
+          }
+        ],
+        "full_table": [
+          {
+            "mask": 0,
+            "mask_binary": "00000",
+            "coalition": "∅（空组合）",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 1,
+            "mask_binary": "00001",
+            "coalition": "{门禁核验}",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 2,
+            "mask_binary": "00010",
+            "coalition": "{视频联动}",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 3,
+            "mask_binary": "00011",
+            "coalition": "{门禁核验、视频联动}",
+            "value": 64,
+            "missing": false
+          },
+          {
+            "mask": 4,
+            "mask_binary": "00100",
+            "coalition": "{强制隔离}",
+            "value": 28,
+            "missing": false
+          },
+          {
+            "mask": 5,
+            "mask_binary": "00101",
+            "coalition": "{门禁核验、强制隔离}",
+            "value": 30,
+            "missing": false
+          },
+          {
+            "mask": 6,
+            "mask_binary": "00110",
+            "coalition": "{视频联动、强制隔离}",
+            "value": 28,
+            "missing": false
+          },
+          {
+            "mask": 7,
+            "mask_binary": "00111",
+            "coalition": "{门禁核验、视频联动、强制隔离}",
+            "value": 55,
+            "missing": true
+          },
+          {
+            "mask": 8,
+            "mask_binary": "01000",
+            "coalition": "{演练培训}",
+            "value": 46,
+            "missing": true
+          },
+          {
+            "mask": 9,
+            "mask_binary": "01001",
+            "coalition": "{门禁核验、演练培训}",
+            "value": 49,
+            "missing": false
+          },
+          {
+            "mask": 10,
+            "mask_binary": "01010",
+            "coalition": "{视频联动、演练培训}",
+            "value": 47,
+            "missing": false
+          },
+          {
+            "mask": 11,
+            "mask_binary": "01011",
+            "coalition": "{门禁核验、视频联动、演练培训}",
+            "value": 77,
+            "missing": false
+          },
+          {
+            "mask": 12,
+            "mask_binary": "01100",
+            "coalition": "{强制隔离、演练培训}",
+            "value": 39,
+            "missing": false
+          },
+          {
+            "mask": 13,
+            "mask_binary": "01101",
+            "coalition": "{门禁核验、强制隔离、演练培训}",
+            "value": 43,
+            "missing": false
+          },
+          {
+            "mask": 14,
+            "mask_binary": "01110",
+            "coalition": "{视频联动、强制隔离、演练培训}",
+            "value": 39,
+            "missing": false
+          },
+          {
+            "mask": 15,
+            "mask_binary": "01111",
+            "coalition": "{门禁核验、视频联动、强制隔离、演练培训}",
+            "value": 70,
+            "missing": true
+          },
+          {
+            "mask": 16,
+            "mask_binary": "10000",
+            "coalition": "{日志审计}",
+            "value": 45,
+            "missing": false
+          },
+          {
+            "mask": 17,
+            "mask_binary": "10001",
+            "coalition": "{门禁核验、日志审计}",
+            "value": 45,
+            "missing": false
+          },
+          {
+            "mask": 18,
+            "mask_binary": "10010",
+            "coalition": "{视频联动、日志审计}",
+            "value": 47,
+            "missing": false
+          },
+          {
+            "mask": 19,
+            "mask_binary": "10011",
+            "coalition": "{门禁核验、视频联动、日志审计}",
+            "value": 77,
+            "missing": false
+          },
+          {
+            "mask": 20,
+            "mask_binary": "10100",
+            "coalition": "{强制隔离、日志审计}",
+            "value": 38,
+            "missing": false
+          },
+          {
+            "mask": 21,
+            "mask_binary": "10101",
+            "coalition": "{门禁核验、强制隔离、日志审计}",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 22,
+            "mask_binary": "10110",
+            "coalition": "{视频联动、强制隔离、日志审计}",
+            "value": 42,
+            "missing": true
+          },
+          {
+            "mask": 23,
+            "mask_binary": "10111",
+            "coalition": "{门禁核验、视频联动、强制隔离、日志审计}",
+            "value": 72,
+            "missing": false
+          },
+          {
+            "mask": 24,
+            "mask_binary": "11000",
+            "coalition": "{演练培训、日志审计}",
+            "value": 55,
+            "missing": false
+          },
+          {
+            "mask": 25,
+            "mask_binary": "11001",
+            "coalition": "{门禁核验、演练培训、日志审计}",
+            "value": 57,
+            "missing": false
+          },
+          {
+            "mask": 26,
+            "mask_binary": "11010",
+            "coalition": "{视频联动、演练培训、日志审计}",
+            "value": 57,
+            "missing": false
+          },
+          {
+            "mask": 27,
+            "mask_binary": "11011",
+            "coalition": "{门禁核验、视频联动、演练培训、日志审计}",
+            "value": 91,
+            "missing": true
+          },
+          {
+            "mask": 28,
+            "mask_binary": "11100",
+            "coalition": "{强制隔离、演练培训、日志审计}",
+            "value": 58,
+            "missing": true
+          },
+          {
+            "mask": 29,
+            "mask_binary": "11101",
+            "coalition": "{门禁核验、强制隔离、演练培训、日志审计}",
+            "value": 63,
+            "missing": false
+          },
+          {
+            "mask": 30,
+            "mask_binary": "11110",
+            "coalition": "{视频联动、强制隔离、演练培训、日志审计}",
+            "value": 61,
+            "missing": false
+          },
+          {
+            "mask": 31,
+            "mask_binary": "11111",
+            "coalition": "{门禁核验、视频联动、强制隔离、演练培训、日志审计}",
+            "value": 99,
+            "missing": false
+          }
+        ]
+      },
+      "upper_witness": {
+        "bound_fraction": "159/10",
+        "missing_values": [
+          {
+            "mask": 7,
+            "mask_binary": "00111",
+            "members": [
+              "门禁核验",
+              "视频联动",
+              "强制隔离"
+            ],
+            "value": 52,
+            "interval": [
+              52,
+              55
+            ]
+          },
+          {
+            "mask": 8,
+            "mask_binary": "01000",
+            "members": [
+              "演练培训"
+            ],
+            "value": 49,
+            "interval": [
+              46,
+              49
+            ]
+          },
+          {
+            "mask": 15,
+            "mask_binary": "01111",
+            "members": [
+              "门禁核验",
+              "视频联动",
+              "强制隔离",
+              "演练培训"
+            ],
+            "value": 73,
+            "interval": [
+              70,
+              73
+            ]
+          },
+          {
+            "mask": 22,
+            "mask_binary": "10110",
+            "members": [
+              "视频联动",
+              "强制隔离",
+              "日志审计"
+            ],
+            "value": 39,
+            "interval": [
+              39,
+              42
+            ]
+          },
+          {
+            "mask": 27,
+            "mask_binary": "11011",
+            "members": [
+              "门禁核验",
+              "视频联动",
+              "演练培训",
+              "日志审计"
+            ],
+            "value": 94,
+            "interval": [
+              91,
+              94
+            ]
+          },
+          {
+            "mask": 28,
+            "mask_binary": "11100",
+            "members": [
+              "强制隔离",
+              "演练培训",
+              "日志审计"
+            ],
+            "value": 60,
+            "interval": [
+              58,
+              60
+            ]
+          }
+        ],
+        "full_table": [
+          {
+            "mask": 0,
+            "mask_binary": "00000",
+            "coalition": "∅（空组合）",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 1,
+            "mask_binary": "00001",
+            "coalition": "{门禁核验}",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 2,
+            "mask_binary": "00010",
+            "coalition": "{视频联动}",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 3,
+            "mask_binary": "00011",
+            "coalition": "{门禁核验、视频联动}",
+            "value": 64,
+            "missing": false
+          },
+          {
+            "mask": 4,
+            "mask_binary": "00100",
+            "coalition": "{强制隔离}",
+            "value": 28,
+            "missing": false
+          },
+          {
+            "mask": 5,
+            "mask_binary": "00101",
+            "coalition": "{门禁核验、强制隔离}",
+            "value": 30,
+            "missing": false
+          },
+          {
+            "mask": 6,
+            "mask_binary": "00110",
+            "coalition": "{视频联动、强制隔离}",
+            "value": 28,
+            "missing": false
+          },
+          {
+            "mask": 7,
+            "mask_binary": "00111",
+            "coalition": "{门禁核验、视频联动、强制隔离}",
+            "value": 52,
+            "missing": true
+          },
+          {
+            "mask": 8,
+            "mask_binary": "01000",
+            "coalition": "{演练培训}",
+            "value": 49,
+            "missing": true
+          },
+          {
+            "mask": 9,
+            "mask_binary": "01001",
+            "coalition": "{门禁核验、演练培训}",
+            "value": 49,
+            "missing": false
+          },
+          {
+            "mask": 10,
+            "mask_binary": "01010",
+            "coalition": "{视频联动、演练培训}",
+            "value": 47,
+            "missing": false
+          },
+          {
+            "mask": 11,
+            "mask_binary": "01011",
+            "coalition": "{门禁核验、视频联动、演练培训}",
+            "value": 77,
+            "missing": false
+          },
+          {
+            "mask": 12,
+            "mask_binary": "01100",
+            "coalition": "{强制隔离、演练培训}",
+            "value": 39,
+            "missing": false
+          },
+          {
+            "mask": 13,
+            "mask_binary": "01101",
+            "coalition": "{门禁核验、强制隔离、演练培训}",
+            "value": 43,
+            "missing": false
+          },
+          {
+            "mask": 14,
+            "mask_binary": "01110",
+            "coalition": "{视频联动、强制隔离、演练培训}",
+            "value": 39,
+            "missing": false
+          },
+          {
+            "mask": 15,
+            "mask_binary": "01111",
+            "coalition": "{门禁核验、视频联动、强制隔离、演练培训}",
+            "value": 73,
+            "missing": true
+          },
+          {
+            "mask": 16,
+            "mask_binary": "10000",
+            "coalition": "{日志审计}",
+            "value": 45,
+            "missing": false
+          },
+          {
+            "mask": 17,
+            "mask_binary": "10001",
+            "coalition": "{门禁核验、日志审计}",
+            "value": 45,
+            "missing": false
+          },
+          {
+            "mask": 18,
+            "mask_binary": "10010",
+            "coalition": "{视频联动、日志审计}",
+            "value": 47,
+            "missing": false
+          },
+          {
+            "mask": 19,
+            "mask_binary": "10011",
+            "coalition": "{门禁核验、视频联动、日志审计}",
+            "value": 77,
+            "missing": false
+          },
+          {
+            "mask": 20,
+            "mask_binary": "10100",
+            "coalition": "{强制隔离、日志审计}",
+            "value": 38,
+            "missing": false
+          },
+          {
+            "mask": 21,
+            "mask_binary": "10101",
+            "coalition": "{门禁核验、强制隔离、日志审计}",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 22,
+            "mask_binary": "10110",
+            "coalition": "{视频联动、强制隔离、日志审计}",
+            "value": 39,
+            "missing": true
+          },
+          {
+            "mask": 23,
+            "mask_binary": "10111",
+            "coalition": "{门禁核验、视频联动、强制隔离、日志审计}",
+            "value": 72,
+            "missing": false
+          },
+          {
+            "mask": 24,
+            "mask_binary": "11000",
+            "coalition": "{演练培训、日志审计}",
+            "value": 55,
+            "missing": false
+          },
+          {
+            "mask": 25,
+            "mask_binary": "11001",
+            "coalition": "{门禁核验、演练培训、日志审计}",
+            "value": 57,
+            "missing": false
+          },
+          {
+            "mask": 26,
+            "mask_binary": "11010",
+            "coalition": "{视频联动、演练培训、日志审计}",
+            "value": 57,
+            "missing": false
+          },
+          {
+            "mask": 27,
+            "mask_binary": "11011",
+            "coalition": "{门禁核验、视频联动、演练培训、日志审计}",
+            "value": 94,
+            "missing": true
+          },
+          {
+            "mask": 28,
+            "mask_binary": "11100",
+            "coalition": "{强制隔离、演练培训、日志审计}",
+            "value": 60,
+            "missing": true
+          },
+          {
+            "mask": 29,
+            "mask_binary": "11101",
+            "coalition": "{门禁核验、强制隔离、演练培训、日志审计}",
+            "value": 63,
+            "missing": false
+          },
+          {
+            "mask": 30,
+            "mask_binary": "11110",
+            "coalition": "{视频联动、强制隔离、演练培训、日志审计}",
+            "value": 61,
+            "missing": false
+          },
+          {
+            "mask": 31,
+            "mask_binary": "11111",
+            "coalition": "{门禁核验、视频联动、强制隔离、演练培训、日志审计}",
+            "value": 99,
+            "missing": false
+          }
+        ]
+      },
+      "witness_attainment_ok": true
+    },
+    {
+      "index": 4,
+      "measure": "日志审计",
+      "lower_fraction": "817/60",
+      "upper_fraction": "89/6",
+      "lower_decimal": 13.616667,
+      "upper_decimal": 14.833333,
+      "width_fraction": "73/60",
+      "midpoint_fraction": "569/40",
+      "lower_witness": {
+        "bound_fraction": "817/60",
+        "missing_values": [
+          {
+            "mask": 7,
+            "mask_binary": "00111",
+            "members": [
+              "门禁核验",
+              "视频联动",
+              "强制隔离"
+            ],
+            "value": 55,
+            "interval": [
+              52,
+              55
+            ]
+          },
+          {
+            "mask": 8,
+            "mask_binary": "01000",
+            "members": [
+              "演练培训"
+            ],
+            "value": 49,
+            "interval": [
+              46,
+              49
+            ]
+          },
+          {
+            "mask": 15,
+            "mask_binary": "01111",
+            "members": [
+              "门禁核验",
+              "视频联动",
+              "强制隔离",
+              "演练培训"
+            ],
+            "value": 73,
+            "interval": [
+              70,
+              73
+            ]
+          },
+          {
+            "mask": 22,
+            "mask_binary": "10110",
+            "members": [
+              "视频联动",
+              "强制隔离",
+              "日志审计"
+            ],
+            "value": 39,
+            "interval": [
+              39,
+              42
+            ]
+          },
+          {
+            "mask": 27,
+            "mask_binary": "11011",
+            "members": [
+              "门禁核验",
+              "视频联动",
+              "演练培训",
+              "日志审计"
+            ],
+            "value": 91,
+            "interval": [
+              91,
+              94
+            ]
+          },
+          {
+            "mask": 28,
+            "mask_binary": "11100",
+            "members": [
+              "强制隔离",
+              "演练培训",
+              "日志审计"
+            ],
+            "value": 58,
+            "interval": [
+              58,
+              60
+            ]
+          }
+        ],
+        "full_table": [
+          {
+            "mask": 0,
+            "mask_binary": "00000",
+            "coalition": "∅（空组合）",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 1,
+            "mask_binary": "00001",
+            "coalition": "{门禁核验}",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 2,
+            "mask_binary": "00010",
+            "coalition": "{视频联动}",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 3,
+            "mask_binary": "00011",
+            "coalition": "{门禁核验、视频联动}",
+            "value": 64,
+            "missing": false
+          },
+          {
+            "mask": 4,
+            "mask_binary": "00100",
+            "coalition": "{强制隔离}",
+            "value": 28,
+            "missing": false
+          },
+          {
+            "mask": 5,
+            "mask_binary": "00101",
+            "coalition": "{门禁核验、强制隔离}",
+            "value": 30,
+            "missing": false
+          },
+          {
+            "mask": 6,
+            "mask_binary": "00110",
+            "coalition": "{视频联动、强制隔离}",
+            "value": 28,
+            "missing": false
+          },
+          {
+            "mask": 7,
+            "mask_binary": "00111",
+            "coalition": "{门禁核验、视频联动、强制隔离}",
+            "value": 55,
+            "missing": true
+          },
+          {
+            "mask": 8,
+            "mask_binary": "01000",
+            "coalition": "{演练培训}",
+            "value": 49,
+            "missing": true
+          },
+          {
+            "mask": 9,
+            "mask_binary": "01001",
+            "coalition": "{门禁核验、演练培训}",
+            "value": 49,
+            "missing": false
+          },
+          {
+            "mask": 10,
+            "mask_binary": "01010",
+            "coalition": "{视频联动、演练培训}",
+            "value": 47,
+            "missing": false
+          },
+          {
+            "mask": 11,
+            "mask_binary": "01011",
+            "coalition": "{门禁核验、视频联动、演练培训}",
+            "value": 77,
+            "missing": false
+          },
+          {
+            "mask": 12,
+            "mask_binary": "01100",
+            "coalition": "{强制隔离、演练培训}",
+            "value": 39,
+            "missing": false
+          },
+          {
+            "mask": 13,
+            "mask_binary": "01101",
+            "coalition": "{门禁核验、强制隔离、演练培训}",
+            "value": 43,
+            "missing": false
+          },
+          {
+            "mask": 14,
+            "mask_binary": "01110",
+            "coalition": "{视频联动、强制隔离、演练培训}",
+            "value": 39,
+            "missing": false
+          },
+          {
+            "mask": 15,
+            "mask_binary": "01111",
+            "coalition": "{门禁核验、视频联动、强制隔离、演练培训}",
+            "value": 73,
+            "missing": true
+          },
+          {
+            "mask": 16,
+            "mask_binary": "10000",
+            "coalition": "{日志审计}",
+            "value": 45,
+            "missing": false
+          },
+          {
+            "mask": 17,
+            "mask_binary": "10001",
+            "coalition": "{门禁核验、日志审计}",
+            "value": 45,
+            "missing": false
+          },
+          {
+            "mask": 18,
+            "mask_binary": "10010",
+            "coalition": "{视频联动、日志审计}",
+            "value": 47,
+            "missing": false
+          },
+          {
+            "mask": 19,
+            "mask_binary": "10011",
+            "coalition": "{门禁核验、视频联动、日志审计}",
+            "value": 77,
+            "missing": false
+          },
+          {
+            "mask": 20,
+            "mask_binary": "10100",
+            "coalition": "{强制隔离、日志审计}",
+            "value": 38,
+            "missing": false
+          },
+          {
+            "mask": 21,
+            "mask_binary": "10101",
+            "coalition": "{门禁核验、强制隔离、日志审计}",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 22,
+            "mask_binary": "10110",
+            "coalition": "{视频联动、强制隔离、日志审计}",
+            "value": 39,
+            "missing": true
+          },
+          {
+            "mask": 23,
+            "mask_binary": "10111",
+            "coalition": "{门禁核验、视频联动、强制隔离、日志审计}",
+            "value": 72,
+            "missing": false
+          },
+          {
+            "mask": 24,
+            "mask_binary": "11000",
+            "coalition": "{演练培训、日志审计}",
+            "value": 55,
+            "missing": false
+          },
+          {
+            "mask": 25,
+            "mask_binary": "11001",
+            "coalition": "{门禁核验、演练培训、日志审计}",
+            "value": 57,
+            "missing": false
+          },
+          {
+            "mask": 26,
+            "mask_binary": "11010",
+            "coalition": "{视频联动、演练培训、日志审计}",
+            "value": 57,
+            "missing": false
+          },
+          {
+            "mask": 27,
+            "mask_binary": "11011",
+            "coalition": "{门禁核验、视频联动、演练培训、日志审计}",
+            "value": 91,
+            "missing": true
+          },
+          {
+            "mask": 28,
+            "mask_binary": "11100",
+            "coalition": "{强制隔离、演练培训、日志审计}",
+            "value": 58,
+            "missing": true
+          },
+          {
+            "mask": 29,
+            "mask_binary": "11101",
+            "coalition": "{门禁核验、强制隔离、演练培训、日志审计}",
+            "value": 63,
+            "missing": false
+          },
+          {
+            "mask": 30,
+            "mask_binary": "11110",
+            "coalition": "{视频联动、强制隔离、演练培训、日志审计}",
+            "value": 61,
+            "missing": false
+          },
+          {
+            "mask": 31,
+            "mask_binary": "11111",
+            "coalition": "{门禁核验、视频联动、强制隔离、演练培训、日志审计}",
+            "value": 99,
+            "missing": false
+          }
+        ]
+      },
+      "upper_witness": {
+        "bound_fraction": "89/6",
+        "missing_values": [
+          {
+            "mask": 7,
+            "mask_binary": "00111",
+            "members": [
+              "门禁核验",
+              "视频联动",
+              "强制隔离"
+            ],
+            "value": 52,
+            "interval": [
+              52,
+              55
+            ]
+          },
+          {
+            "mask": 8,
+            "mask_binary": "01000",
+            "members": [
+              "演练培训"
+            ],
+            "value": 46,
+            "interval": [
+              46,
+              49
+            ]
+          },
+          {
+            "mask": 15,
+            "mask_binary": "01111",
+            "members": [
+              "门禁核验",
+              "视频联动",
+              "强制隔离",
+              "演练培训"
+            ],
+            "value": 70,
+            "interval": [
+              70,
+              73
+            ]
+          },
+          {
+            "mask": 22,
+            "mask_binary": "10110",
+            "members": [
+              "视频联动",
+              "强制隔离",
+              "日志审计"
+            ],
+            "value": 42,
+            "interval": [
+              39,
+              42
+            ]
+          },
+          {
+            "mask": 27,
+            "mask_binary": "11011",
+            "members": [
+              "门禁核验",
+              "视频联动",
+              "演练培训",
+              "日志审计"
+            ],
+            "value": 94,
+            "interval": [
+              91,
+              94
+            ]
+          },
+          {
+            "mask": 28,
+            "mask_binary": "11100",
+            "members": [
+              "强制隔离",
+              "演练培训",
+              "日志审计"
+            ],
+            "value": 60,
+            "interval": [
+              58,
+              60
+            ]
+          }
+        ],
+        "full_table": [
+          {
+            "mask": 0,
+            "mask_binary": "00000",
+            "coalition": "∅（空组合）",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 1,
+            "mask_binary": "00001",
+            "coalition": "{门禁核验}",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 2,
+            "mask_binary": "00010",
+            "coalition": "{视频联动}",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 3,
+            "mask_binary": "00011",
+            "coalition": "{门禁核验、视频联动}",
+            "value": 64,
+            "missing": false
+          },
+          {
+            "mask": 4,
+            "mask_binary": "00100",
+            "coalition": "{强制隔离}",
+            "value": 28,
+            "missing": false
+          },
+          {
+            "mask": 5,
+            "mask_binary": "00101",
+            "coalition": "{门禁核验、强制隔离}",
+            "value": 30,
+            "missing": false
+          },
+          {
+            "mask": 6,
+            "mask_binary": "00110",
+            "coalition": "{视频联动、强制隔离}",
+            "value": 28,
+            "missing": false
+          },
+          {
+            "mask": 7,
+            "mask_binary": "00111",
+            "coalition": "{门禁核验、视频联动、强制隔离}",
+            "value": 52,
+            "missing": true
+          },
+          {
+            "mask": 8,
+            "mask_binary": "01000",
+            "coalition": "{演练培训}",
+            "value": 46,
+            "missing": true
+          },
+          {
+            "mask": 9,
+            "mask_binary": "01001",
+            "coalition": "{门禁核验、演练培训}",
+            "value": 49,
+            "missing": false
+          },
+          {
+            "mask": 10,
+            "mask_binary": "01010",
+            "coalition": "{视频联动、演练培训}",
+            "value": 47,
+            "missing": false
+          },
+          {
+            "mask": 11,
+            "mask_binary": "01011",
+            "coalition": "{门禁核验、视频联动、演练培训}",
+            "value": 77,
+            "missing": false
+          },
+          {
+            "mask": 12,
+            "mask_binary": "01100",
+            "coalition": "{强制隔离、演练培训}",
+            "value": 39,
+            "missing": false
+          },
+          {
+            "mask": 13,
+            "mask_binary": "01101",
+            "coalition": "{门禁核验、强制隔离、演练培训}",
+            "value": 43,
+            "missing": false
+          },
+          {
+            "mask": 14,
+            "mask_binary": "01110",
+            "coalition": "{视频联动、强制隔离、演练培训}",
+            "value": 39,
+            "missing": false
+          },
+          {
+            "mask": 15,
+            "mask_binary": "01111",
+            "coalition": "{门禁核验、视频联动、强制隔离、演练培训}",
+            "value": 70,
+            "missing": true
+          },
+          {
+            "mask": 16,
+            "mask_binary": "10000",
+            "coalition": "{日志审计}",
+            "value": 45,
+            "missing": false
+          },
+          {
+            "mask": 17,
+            "mask_binary": "10001",
+            "coalition": "{门禁核验、日志审计}",
+            "value": 45,
+            "missing": false
+          },
+          {
+            "mask": 18,
+            "mask_binary": "10010",
+            "coalition": "{视频联动、日志审计}",
+            "value": 47,
+            "missing": false
+          },
+          {
+            "mask": 19,
+            "mask_binary": "10011",
+            "coalition": "{门禁核验、视频联动、日志审计}",
+            "value": 77,
+            "missing": false
+          },
+          {
+            "mask": 20,
+            "mask_binary": "10100",
+            "coalition": "{强制隔离、日志审计}",
+            "value": 38,
+            "missing": false
+          },
+          {
+            "mask": 21,
+            "mask_binary": "10101",
+            "coalition": "{门禁核验、强制隔离、日志审计}",
+            "value": 40,
+            "missing": false
+          },
+          {
+            "mask": 22,
+            "mask_binary": "10110",
+            "coalition": "{视频联动、强制隔离、日志审计}",
+            "value": 42,
+            "missing": true
+          },
+          {
+            "mask": 23,
+            "mask_binary": "10111",
+            "coalition": "{门禁核验、视频联动、强制隔离、日志审计}",
+            "value": 72,
+            "missing": false
+          },
+          {
+            "mask": 24,
+            "mask_binary": "11000",
+            "coalition": "{演练培训、日志审计}",
+            "value": 55,
+            "missing": false
+          },
+          {
+            "mask": 25,
+            "mask_binary": "11001",
+            "coalition": "{门禁核验、演练培训、日志审计}",
+            "value": 57,
+            "missing": false
+          },
+          {
+            "mask": 26,
+            "mask_binary": "11010",
+            "coalition": "{视频联动、演练培训、日志审计}",
+            "value": 57,
+            "missing": false
+          },
+          {
+            "mask": 27,
+            "mask_binary": "11011",
+            "coalition": "{门禁核验、视频联动、演练培训、日志审计}",
+            "value": 94,
+            "missing": true
+          },
+          {
+            "mask": 28,
+            "mask_binary": "11100",
+            "coalition": "{强制隔离、演练培训、日志审计}",
+            "value": 60,
+            "missing": true
+          },
+          {
+            "mask": 29,
+            "mask_binary": "11101",
+            "coalition": "{门禁核验、强制隔离、演练培训、日志审计}",
+            "value": 63,
+            "missing": false
+          },
+          {
+            "mask": 30,
+            "mask_binary": "11110",
+            "coalition": "{视频联动、强制隔离、演练培训、日志审计}",
+            "value": 61,
+            "missing": false
+          },
+          {
+            "mask": 31,
+            "mask_binary": "11111",
+            "coalition": "{门禁核验、视频联动、强制隔离、演练培训、日志审计}",
+            "value": 99,
+            "missing": false
+          }
+        ]
+      },
+      "witness_attainment_ok": true
+    }
+  ],
+  "brute_force": {
+    "completions": 3072,
+    "matches_analytic_bounds": true
+  },
+  "witness_checks": [
+    {
+      "measure": "门禁核验",
+      "endpoint": "lower",
+      "witness_recomputed": "253/15",
+      "bound": "253/15",
+      "attains": true,
+      "permutation_crosscheck": true
+    },
+    {
+      "measure": "门禁核验",
+      "endpoint": "upper",
+      "witness_recomputed": "53/3",
+      "bound": "53/3",
+      "attains": true,
+      "permutation_crosscheck": true
+    },
+    {
+      "measure": "视频联动",
+      "endpoint": "lower",
+      "witness_recomputed": "239/15",
+      "bound": "239/15",
+      "attains": true,
+      "permutation_crosscheck": true
+    },
+    {
+      "measure": "视频联动",
+      "endpoint": "upper",
+      "witness_recomputed": "1001/60",
+      "bound": "1001/60",
+      "attains": true,
+      "permutation_crosscheck": true
+    },
+    {
+      "measure": "强制隔离",
+      "endpoint": "lower",
+      "witness_recomputed": "-93/20",
+      "bound": "-93/20",
+      "attains": true,
+      "permutation_crosscheck": true
+    },
+    {
+      "measure": "强制隔离",
+      "endpoint": "upper",
+      "witness_recomputed": "-209/60",
+      "bound": "-209/60",
+      "attains": true,
+      "permutation_crosscheck": true
+    },
+    {
+      "measure": "演练培训",
+      "endpoint": "lower",
+      "witness_recomputed": "439/30",
+      "bound": "439/30",
+      "attains": true,
+      "permutation_crosscheck": true
+    },
+    {
+      "measure": "演练培训",
+      "endpoint": "upper",
+      "witness_recomputed": "159/10",
+      "bound": "159/10",
+      "attains": true,
+      "permutation_crosscheck": true
+    },
+    {
+      "measure": "日志审计",
+      "endpoint": "lower",
+      "witness_recomputed": "817/60",
+      "bound": "817/60",
+      "attains": true,
+      "permutation_crosscheck": true
+    },
+    {
+      "measure": "日志审计",
+      "endpoint": "upper",
+      "witness_recomputed": "89/6",
+      "bound": "89/6",
+      "attains": true,
+      "permutation_crosscheck": true
+    }
+  ],
+  "midpoint_ranking_reference": [
+    {
+      "rank": 1,
+      "measure": "门禁核验",
+      "midpoint_fraction": "259/15"
+    },
+    {
+      "rank": 2,
+      "measure": "视频联动",
+      "midpoint_fraction": "1957/120"
+    },
+    {
+      "rank": 3,
+      "measure": "演练培训",
+      "midpoint_fraction": "229/15"
+    },
+    {
+      "rank": 4,
+      "measure": "日志审计",
+      "midpoint_fraction": "569/40"
+    },
+    {
+      "rank": 5,
+      "measure": "强制隔离",
+      "midpoint_fraction": "-61/15"
+    }
+  ],
+  "robust_top2": [
+    {
+      "measure": "门禁核验",
+      "lower_fraction": "253/15",
+      "upper_fraction": "53/3"
+    },
+    {
+      "measure": "视频联动",
+      "lower_fraction": "239/15",
+      "upper_fraction": "1001/60"
+    }
+  ],
+  "reference_counts": [
+    {
+      "mask": 7,
+      "size": 3,
+      "permutation_slot_references": 24,
+      "roles": "进入前前缀 + 进入后组合"
+    },
+    {
+      "mask": 8,
+      "size": 1,
+      "permutation_slot_references": 48,
+      "roles": "进入前前缀 + 进入后组合"
+    },
+    {
+      "mask": 15,
+      "size": 4,
+      "permutation_slot_references": 48,
+      "roles": "进入前前缀 + 进入后组合"
+    },
+    {
+      "mask": 22,
+      "size": 3,
+      "permutation_slot_references": 24,
+      "roles": "进入前前缀 + 进入后组合"
+    },
+    {
+      "mask": 27,
+      "size": 4,
+      "permutation_slot_references": 48,
+      "roles": "进入前前缀 + 进入后组合"
+    },
+    {
+      "mask": 28,
+      "size": 3,
+      "permutation_slot_references": 24,
+      "roles": "进入前前缀 + 进入后组合"
+    }
+  ]
+}

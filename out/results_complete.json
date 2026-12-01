@@ -1,0 +1,124 @@
+{
+  "title": "复盘桌防护措施组合演练分数（完整复测表，n=5）",
+  "n": 5,
+  "measures": [
+    "门禁核验",
+    "视频联动",
+    "强制隔离",
+    "演练培训",
+    "日志审计"
+  ],
+  "complete": true,
+  "known_count": 32,
+  "missing_count": 0,
+  "denominator": 120,
+  "checks": {
+    "permutation_equals_subset": true
+  },
+  "players": [
+    {
+      "index": 0,
+      "measure": "门禁核验",
+      "phi_fraction": "52/3",
+      "phi_decimal": 17.333333,
+      "phi_exact": {
+        "numerator": 52,
+        "denominator": 3
+      }
+    },
+    {
+      "index": 1,
+      "measure": "视频联动",
+      "phi_fraction": "49/3",
+      "phi_decimal": 16.333333,
+      "phi_exact": {
+        "numerator": 49,
+        "denominator": 3
+      }
+    },
+    {
+      "index": 2,
+      "measure": "强制隔离",
+      "phi_fraction": "-25/6",
+      "phi_decimal": -4.166667,
+      "phi_exact": {
+        "numerator": -25,
+        "denominator": 6
+      }
+    },
+    {
+      "index": 3,
+      "measure": "演练培训",
+      "phi_fraction": "91/6",
+      "phi_decimal": 15.166667,
+      "phi_exact": {
+        "numerator": 91,
+        "denominator": 6
+      }
+    },
+    {
+      "index": 4,
+      "measure": "日志审计",
+      "phi_fraction": "43/3",
+      "phi_decimal": 14.333333,
+      "phi_exact": {
+        "numerator": 43,
+        "denominator": 3
+      }
+    }
+  ],
+  "efficiency": {
+    "sum_phi": "59",
+    "v_full_minus_v_empty": 59,
+    "ok": true
+  },
+  "ranking": [
+    {
+      "rank": 1,
+      "measure": "门禁核验",
+      "phi_fraction": "52/3",
+      "phi_decimal": 17.333333,
+      "negative": false
+    },
+    {
+      "rank": 2,
+      "measure": "视频联动",
+      "phi_fraction": "49/3",
+      "phi_decimal": 16.333333,
+      "negative": false
+    },
+    {
+      "rank": 3,
+      "measure": "演练培训",
+      "phi_fraction": "91/6",
+      "phi_decimal": 15.166667,
+      "negative": false
+    },
+    {
+      "rank": 4,
+      "measure": "日志审计",
+      "phi_fraction": "43/3",
+      "phi_decimal": 14.333333,
+      "negative": false
+    },
+    {
+      "rank": 5,
+      "measure": "强制隔离",
+      "phi_fraction": "-25/6",
+      "phi_decimal": -4.166667,
+      "negative": true
+    }
+  ],
+  "top2": [
+    {
+      "measure": "门禁核验",
+      "phi_fraction": "52/3",
+      "phi_decimal": 17.333333
+    },
+    {
+      "measure": "视频联动",
+      "phi_fraction": "49/3",
+      "phi_decimal": 16.333333
+    }
+  ]
+}
